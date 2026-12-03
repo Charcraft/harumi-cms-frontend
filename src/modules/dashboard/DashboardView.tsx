@@ -107,14 +107,15 @@ export function DashboardView({ metrics, days, onChangeDays, onNavigate }: Dashb
             </div>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'flex-end', gap: 8, height: 190, paddingTop: 12 }}>
-            {metrics.daily_series.map((pt) => {
+          <div style={{ overflowX: 'auto', paddingBottom: 4 }}>
+          <div style={{ display: 'flex', alignItems: 'flex-end', gap: 6, height: 190, paddingTop: 12, minWidth: 320 }}>
+            {metrics.daily_series.map((pt, idx) => {
               const landPct = (pt.landing_views / maxDaily) * 100;
               const blogPct = (pt.blog_views / maxDaily) * 100;
               return (
                 <div
                   key={pt.date}
-                  style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, height: '100%' }}
+                  style={{ flex: 1, minWidth: 16, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, height: '100%' }}
                   title={`${pt.date}: Landing ${pt.landing_views} · Blog ${pt.blog_views}`}
                 >
                   <div style={{ flex: 1, width: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', gap: 2 }}>
@@ -135,12 +136,13 @@ export function DashboardView({ metrics, days, onChangeDays, onNavigate }: Dashb
                       }}
                     />
                   </div>
-                  <span className="tabular" style={{ fontSize: 10.5, color: 'var(--ink-muted)' }}>
-                    {pt.date.slice(5)}
+                  <span className="tabular" style={{ fontSize: 10, color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>
+                    {metrics.daily_series.length > 10 && idx % 2 === 1 ? '' : pt.date.slice(5)}
                   </span>
                 </div>
               );
             })}
+          </div>
           </div>
         </section>
 

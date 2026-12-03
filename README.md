@@ -2,6 +2,13 @@
 
 Interfaz de administración web (**CMS Headless**) desarrollada bajo arquitectura **MVVM** para la materia de **Aplicaciones Web** (Universidad Politécnica de Chiapas · Grupo `4.° C`).
 
+### Enlaces en producción
+- **Panel CMS desplegado:** https://harumi-cms-frontend.vercel.app
+- **Backend API + Swagger Docs:** https://harumi-cms-api.vercel.app/docs
+- **Repositorio de la API:** https://github.com/Charcraft/harumi-cms-api
+- **Landing Profesional en vivo:** https://harumi-cms-api.vercel.app/site/landing/
+- **Blog Personal en vivo:** https://harumi-cms-api.vercel.app/site/blog/
+
 Permite organizar, editar, previsualizar en tiempo real y medir los dos sitios de **Harumi Jacqueline Rincón Acero**:
 - **Landing Profesional (`landing web`)** — Portada y Hero, Lenguajes, Proyectos, Eventos y Torneos de Robótica, Certificaciones, SEO y paleta *coquette*.
 - **Blog Personal (`harumi-dev-blog`)** — Publicaciones, auditoría editorial, carrusel *Projekt* de destacados y moderación de comentarios.
