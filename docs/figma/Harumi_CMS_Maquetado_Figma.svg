@@ -1,0 +1,865 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4120" height="1480" viewBox="0 0 4120 1480">
+  <rect x="0" y="0" width="4120" height="1480" fill="#E5E5E5"/>
+  <!-- Header Banner on Canvas -->
+  <g id="Encabezado_Maquetado">
+    <rect x="60" y="36" width="4000" height="86" rx="10" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.5"/>
+    <text x="92" y="74" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#2B2B33" text-anchor="start">MAQUETADO WIREFRAME — HARUMI.DEV STUDIO CMS (ACT03 · FIGMA)</text>
+    <text x="92" y="102" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E7A" text-anchor="start">Planificacion visual de pantallas para gestionar Landing Profesional y Blog Personal · Harumi Jacqueline Rincon Acero (UPChiapas · Aplicaciones Web 4° C)</text>
+    <rect x="3540" y="56" width="220" height="20" rx="10" fill="#F6E7EE" stroke="none" stroke-width="0"/>
+<text x="3650.0" y="69.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#C97A94" text-anchor="middle">7 Pantallas · Flujo Completo</text>
+    <rect x="3780" y="56" width="240" height="20" rx="10" fill="#EFEFF4" stroke="none" stroke-width="0"/>
+<text x="3900.0" y="69.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">Nivel: Maquetado / Mid-Fidelity</text>
+  </g>
+
+  <!-- Row 1: Login -> Dashboard -> Landing Hero -> Landing Secciones -->
+  <g id="01_Login">
+<text x="60" y="168" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">01 · Inicio de Sesion (Acceso JWT)</text>
+<rect x="60" y="180" width="640" height="480" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="210" y="242" width="340" height="356" rx="10" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<rect x="236" y="268" width="34" height="34" rx="8" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="253" y="290" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="280" y="282" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev Studio</text>
+<text x="280" y="298" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Acceso al panel administrador CMS</text>
+<text x="236" y="333" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Correo electronico</text>
+<rect x="236" y="338" width="288" height="32" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="245" y="358.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">harumi@harumi.dev</text>
+<text x="236" y="395" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Contrasena</text>
+<rect x="236" y="400" width="288" height="32" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="245" y="420.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">••••••••••••</text>
+<rect x="236" y="454" width="288" height="36" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="380.0" y="476.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Entrar al CMS</text>
+<line x1="236" y1="512" x2="524" y2="512" stroke="#CFCFD6" stroke-width="1"/>
+<text x="236" y="530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Accesos rapidos de prueba:</text>
+<rect x="236" y="542" width="138" height="28" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="305.0" y="560.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Rol Admin (Harumi)</text>
+<rect x="386" y="542" width="138" height="28" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="455.0" y="560.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Rol Editor (Demo)</text>
+</g>
+  <line x1="710" y1="420" x2="770" y2="420" stroke="#C97A94" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="740" y="408" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#C97A94" text-anchor="middle">Auth -&gt;</text>
+  <g id="02_Dashboard_Estadisticas">
+<text x="780" y="168" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">02 · Resumen y Estadisticas (Metrics API)</text>
+<rect x="780" y="180" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="780" y="180" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="794" y="194" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="807" y="211" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="828" y="206" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="828" y="219" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="792" y1="232" x2="963" y2="232" stroke="#CFCFD6" stroke-width="1"/>
+<text x="796" y="248" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="790" y="256" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="798" y="263" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="815" y="272" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Resumen / Stats</text>
+<text x="796" y="293" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="798" y="308" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="317" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Portada y Hero</text>
+<rect x="798" y="335" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="344" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="798" y="362" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="371" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="798" y="389" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="398" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Eventos</text>
+<rect x="798" y="416" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="425" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="796" y="446" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="798" y="461" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="470" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Publicaciones</text>
+<rect x="798" y="488" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="497" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Comentarios</text>
+<text x="796" y="518" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="798" y="533" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="542" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="798" y="560" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="569" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Medios y SEO</text>
+<line x1="792" y1="706" x2="963" y2="706" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="808" cy="730" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="827" y="728" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="827" y="740" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="975" y="180" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="995" y="206" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Resumen y Estadisticas</text>
+<text x="995" y="222" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="1435" y="194" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1478.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="1528" y="194" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1567.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="1614" y="194" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="1658.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="992" y="250" width="210" height="26" rx="5" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1097" y="267" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="middle">7 dias   |   [ 14 dias ]   |   30 dias</text>
+<rect x="1485" y="250" width="102" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1536.0" y="267.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Editar Portada</text>
+<rect x="1595" y="250" width="108" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="1649.0" y="267.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Nuevo Post</text>
+<rect x="992" y="288" width="166" height="76" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1004" y="308" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Visitas totales</text>
+<text x="1004" y="335" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#2B2B33" text-anchor="start">316</text>
+<text x="1004" y="353" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Landing + Blog</text>
+<rect x="1170" y="288" width="166" height="76" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1182" y="308" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Visitantes unicos</text>
+<text x="1182" y="335" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#2B2B33" text-anchor="start">225</text>
+<text x="1182" y="353" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Rebote 22.2%</text>
+<rect x="1348" y="288" width="166" height="76" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1360" y="308" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Tiempo promedio</text>
+<text x="1360" y="335" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#2B2B33" text-anchor="start">3m 27s</text>
+<text x="1360" y="353" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Retencion real</text>
+<rect x="1526" y="288" width="166" height="76" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1538" y="308" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Contenido activo</text>
+<text x="1538" y="335" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#2B2B33" text-anchor="start">22</text>
+<text x="1538" y="353" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">4 posts · 18 bloques</text>
+<rect x="992" y="378" width="420" height="200" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1006" y="400" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Grafica de actividad diaria (Landing vs Blog)</text>
+<rect x="1278" y="388" width="56" height="20" rx="10" fill="#F6E7EE" stroke="none" stroke-width="0"/>
+<text x="1306.0" y="401.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#C97A94" text-anchor="middle">Landing</text>
+<rect x="1340" y="388" width="56" height="20" rx="10" fill="#EFEBF5" stroke="none" stroke-width="0"/>
+<text x="1368.0" y="401.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6D5A82" text-anchor="middle">Blog</text>
+<rect x="1014" y="494" width="22" height="58" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1014" y="450" width="22" height="42" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1025" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D1</text>
+<rect x="1052" y="487" width="22" height="65" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1052" y="449" width="22" height="36" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1063" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D2</text>
+<rect x="1090" y="480" width="22" height="72" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1090" y="432" width="22" height="46" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1101" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D3</text>
+<rect x="1128" y="472" width="22" height="80" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1128" y="430" width="22" height="40" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1139" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D4</text>
+<rect x="1166" y="478" width="22" height="74" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1166" y="424" width="22" height="52" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1177" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D5</text>
+<rect x="1204" y="497" width="22" height="55" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1204" y="451" width="22" height="44" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1215" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D6</text>
+<rect x="1242" y="484" width="22" height="68" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1242" y="434" width="22" height="48" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1253" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D7</text>
+<rect x="1280" y="474" width="22" height="78" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1280" y="422" width="22" height="50" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1291" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D8</text>
+<rect x="1318" y="467" width="22" height="85" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1318" y="420" width="22" height="45" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1329" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D9</text>
+<rect x="1356" y="490" width="22" height="62" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1356" y="450" width="22" height="38" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<text x="1367" y="566" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">D10</text>
+<rect x="1426" y="378" width="276" height="200" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1440" y="400" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Salud de los sitios</text>
+<rect x="1438" y="414" width="252" height="25" rx="5" fill="#F6F6F9" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1448" y="430" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">[OK] Metadatos SEO completos</text>
+<rect x="1438" y="446" width="252" height="25" rx="5" fill="#F6F6F9" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1448" y="462" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">[OK] Carrusel Projekt activo (3)</text>
+<rect x="1438" y="478" width="252" height="25" rx="5" fill="#F6F6F9" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1448" y="494" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">[OK] Borradores revisados</text>
+<rect x="1438" y="510" width="252" height="25" rx="5" fill="#F6F6F9" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1448" y="526" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">[OK] Footer profesional</text>
+<text x="1440" y="554" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="start">Landing 58%  |  Blog 42%</text>
+<rect x="1440" y="561" width="145" height="7" rx="3" fill="#C97A94" stroke="none" stroke-width="0"/>
+<rect x="1587" y="561" width="102" height="7" rx="3" fill="#B5A3C7" stroke="none" stroke-width="0"/>
+<rect x="992" y="592" width="710" height="150" rx="7" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1006" y="614" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Contenido mas visitado y fuentes de trafico</text>
+<line x1="1006" y1="624" x2="1688" y2="624" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1010" y="644" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Portafolio Landing Profesional (Harumi.Dev)</text>
+<text x="1382" y="644" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Landing</text>
+<text x="1482" y="644" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="start">PUBLICADO</text>
+<text x="1678" y="644" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="end">182 visitas</text>
+<line x1="1006" y1="651" x2="1688" y2="651" stroke="#EFEFF3" stroke-width="1"/>
+<text x="1010" y="668" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Torneo Internacional en Morelia</text>
+<text x="1382" y="668" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Blog</text>
+<text x="1482" y="668" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="start">PUBLICADO</text>
+<text x="1678" y="668" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="end">163 visitas</text>
+<line x1="1006" y1="675" x2="1688" y2="675" stroke="#EFEFF3" stroke-width="1"/>
+<text x="1010" y="692" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Campeonato Nacional de Robotica</text>
+<text x="1382" y="692" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Blog</text>
+<text x="1482" y="692" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="start">PUBLICADO</text>
+<text x="1678" y="692" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="end">148 visitas</text>
+<line x1="1006" y1="699" x2="1688" y2="699" stroke="#EFEFF3" stroke-width="1"/>
+<text x="1010" y="716" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Proyecto Integrador Avistock</text>
+<text x="1382" y="716" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Blog</text>
+<text x="1482" y="716" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="start">PUBLICADO</text>
+<text x="1678" y="716" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="end">119 visitas</text>
+</g>
+  <line x1="1730" y1="460" x2="1790" y2="460" stroke="#9E9EA8" stroke-width="2" stroke-dasharray="6 4"/>
+  <g id="03_Landing_Hero_Preview">
+<text x="1800" y="168" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">03 · Editor Landing: Portada y Hero + Vista Previa CSS</text>
+<rect x="1800" y="180" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="1800" y="180" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="1814" y="194" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="1827" y="211" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="1848" y="206" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="1848" y="219" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="1812" y1="232" x2="1983" y2="232" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1816" y="248" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="1818" y="263" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="272" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Resumen / Stats</text>
+<text x="1816" y="293" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="1810" y="301" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="1818" y="308" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="1835" y="317" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Portada y Hero</text>
+<rect x="1818" y="335" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="344" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="1818" y="362" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="371" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="1818" y="389" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="398" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Eventos</text>
+<rect x="1818" y="416" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="425" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="1816" y="446" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="1818" y="461" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="470" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Publicaciones</text>
+<rect x="1818" y="488" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="497" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Comentarios</text>
+<text x="1816" y="518" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="1818" y="533" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="542" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="1818" y="560" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="569" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Medios y SEO</text>
+<line x1="1812" y1="706" x2="1983" y2="706" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="1828" cy="730" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="1847" y="728" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="1847" y="740" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="1995" y="180" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2015" y="206" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Landing · Portada y Hero</text>
+<text x="2015" y="222" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="2455" y="194" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="2498.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="2548" y="194" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="2587.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="2634" y="194" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="2678.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="2012" y="250" width="326" height="492" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2028" y="274" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Formulario de Hero y Portada</text>
+<text x="2028" y="297" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Logo principal</text>
+<rect x="2028" y="302" width="140" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="320.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Harumi</text>
+<text x="2180" y="297" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Acento</text>
+<rect x="2180" y="302" width="140" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2189" y="320.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">.Dev</text>
+<text x="2028" y="351" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Nombre en cursiva</text>
+<rect x="2028" y="356" width="292" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="374.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Harumi Jacqueline Rincon Acero</text>
+<text x="2028" y="405" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Titular H1</text>
+<rect x="2028" y="410" width="292" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="428.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Estudiante de la UPChiapas...</text>
+<text x="2028" y="459" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Descripcion</text>
+<rect x="2028" y="464" width="292" height="46" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="491.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Ingenieria en TI e Innovacion Digital...</text>
+<text x="2028" y="531" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Texto boton CTA</text>
+<rect x="2028" y="536" width="140" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="554.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Ver mis proyectos</text>
+<text x="2180" y="531" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Foto perfil</text>
+<rect x="2180" y="536" width="140" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2189" y="554.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">perfil.jpeg</text>
+<text x="2028" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="start">Colores CSS originales (--acento / --titulo-lila):</text>
+<rect x="2028" y="594" width="24" height="24" rx="4" fill="#FFB6C1" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2058" y="610" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">#FFB6C1</text>
+<rect x="2142" y="594" width="24" height="24" rx="4" fill="#9D8BB0" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2172" y="610" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">#9D8BB0</text>
+<text x="2028" y="639" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Footer / SEO</text>
+<rect x="2028" y="644" width="292" height="28" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="2037" y="662.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">© 2026 Harumi Rincon Acero</text>
+<rect x="2162" y="694" width="158" height="32" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="2241.0" y="714.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Guardar cambios</text>
+<rect x="2352" y="250" width="370" height="492" rx="8" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<rect x="2352" y="250" width="370" height="34" rx="8" fill="#F2F2F5" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="2366" cy="267" r="4" fill="#5CB85C"/>
+<text x="2377" y="271" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2B2B33" text-anchor="start">Vista previa · Hero</text>
+<rect x="2532" y="257" width="94" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="2579" y="270" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">Seccion | Completa</text>
+<rect x="2634" y="257" width="78" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="2673" y="270" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">PC | Tab | Mov</text>
+<rect x="2362" y="294" width="350" height="438" rx="6" fill="#FDF4F8" stroke="#E9D2DD" stroke-width="1"/>
+<rect x="2372" y="304" width="330" height="32" rx="5" fill="#FFFFFF" stroke="#EAD4E0" stroke-width="1"/>
+<text x="2382" y="324" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#B5A3C7" text-anchor="start">Harumi.Dev</text>
+<text x="2692" y="324" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="end">Sobre mi · Skills · Proyectos · Blog</text>
+<circle cx="2493.0" cy="364" r="11" fill="#FFB6C1" stroke="#E89EB0"/>
+<circle cx="2581.0" cy="364" r="11" fill="#FFB6C1" stroke="#E89EB0"/>
+<rect x="2479.0" y="364" width="116" height="116" rx="10" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="2483.0" y1="368" x2="2591.0" y2="476" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="2591.0" y1="368" x2="2483.0" y2="476" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="2495.0" y="412.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="2537.0" y="426.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto Perfil</text>
+<text x="2537.0" y="508" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C97A94" text-anchor="middle">Hola, soy Harumi Jacqueline Rincon</text>
+<text x="2537.0" y="536" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#7E6B94" text-anchor="middle">Soy estudiante de la Universidad</text>
+<text x="2537.0" y="556" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#7E6B94" text-anchor="middle">Politecnica de Chiapas.</text>
+<rect x="2406" y="570" width="262" height="10" rx="4" fill="#E8DFE8" stroke="none" stroke-width="0"/>
+<rect x="2430" y="586" width="214" height="10" rx="4" fill="#E8DFE8" stroke="none" stroke-width="0"/>
+<rect x="2471.0" y="610" width="132" height="30" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="2537.0" y="629.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Ver mis proyectos</text>
+<line x1="2376" y1="686" x2="2698" y2="686" stroke="#EAD4E0" stroke-width="1"/>
+<text x="2537.0" y="712" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">© 2026 Harumi Jacqueline Rincon Acero</text>
+</g>
+  <line x1="2750" y1="460" x2="2810" y2="460" stroke="#9E9EA8" stroke-width="2" stroke-dasharray="6 4"/>
+  <g id="04_Landing_Secciones_Eventos">
+<text x="2820" y="168" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">04 · Editor Landing: Secciones Independientes (Eventos / Proyectos / Skills)</text>
+<rect x="2820" y="180" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="2820" y="180" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="2834" y="194" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="2847" y="211" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="2868" y="206" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="2868" y="219" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="2832" y1="232" x2="3003" y2="232" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2836" y="248" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="2838" y="263" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="272" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Resumen / Stats</text>
+<text x="2836" y="293" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="2838" y="308" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="317" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Portada y Hero</text>
+<rect x="2838" y="335" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="344" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="2838" y="362" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="371" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="2830" y="382" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="2838" y="389" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="2855" y="398" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Eventos</text>
+<rect x="2838" y="416" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="425" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="2836" y="446" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="2838" y="461" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="470" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Publicaciones</text>
+<rect x="2838" y="488" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="497" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Comentarios</text>
+<text x="2836" y="518" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="2838" y="533" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="542" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="2838" y="560" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="569" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Medios y SEO</text>
+<line x1="2832" y1="706" x2="3003" y2="706" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="2848" cy="730" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="2867" y="728" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="2867" y="740" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="3015" y="180" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3035" y="206" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Landing · Eventos y Torneos</text>
+<text x="3035" y="222" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="3475" y="194" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3518.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="3568" y="194" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3607.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="3654" y="194" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="3698.0" y="211.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="3032" y="250" width="326" height="266" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3048" y="274" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Agregar o editar evento</text>
+<text x="3048" y="297" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Etiqueta</text>
+<rect x="3048" y="302" width="140" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="3057" y="319.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Torneo / Concurso</text>
+<text x="3200" y="297" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Fecha</text>
+<rect x="3200" y="302" width="140" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="3209" y="319.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">2024-03</text>
+<text x="3048" y="347" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Titulo del evento</text>
+<rect x="3048" y="352" width="292" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="3057" y="369.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Campeonato Nacional VEX 2024</text>
+<text x="3048" y="397" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Resena</text>
+<rect x="3048" y="402" width="292" height="44" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="3057" y="428.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Participacion en Chihuahua...</text>
+<rect x="3048" y="466" width="118" height="28" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3107.0" y="484.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Elegir foto</text>
+<rect x="3190" y="466" width="150" height="28" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="3265.0" y="484.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ Agregar evento</text>
+<rect x="3032" y="530" width="326" height="212" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3048" y="552" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Elementos registrados (6)</text>
+<rect x="3046" y="564" width="298" height="35" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<rect x="3054" y="570" width="30" height="23" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="0.8"/>
+<text x="3092" y="580" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Torneo Internacional VEX</text>
+<text x="3092" y="593" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">Morelia · 2023</text>
+<text x="3314" y="585" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="3046" y="606" width="298" height="35" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<rect x="3054" y="612" width="30" height="23" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="0.8"/>
+<text x="3092" y="622" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Campeonato Nacional STEAM</text>
+<text x="3092" y="635" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">Chihuahua · 2024</text>
+<text x="3314" y="627" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="3046" y="648" width="298" height="35" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<rect x="3054" y="654" width="30" height="23" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="0.8"/>
+<text x="3092" y="664" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Proyecto Integrador Avistock</text>
+<text x="3092" y="677" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">Software · 2024</text>
+<text x="3314" y="669" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="3046" y="690" width="298" height="35" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<rect x="3054" y="696" width="30" height="23" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="0.8"/>
+<text x="3092" y="706" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Intercecyte-TBC Chiapas</text>
+<text x="3092" y="719" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">Estatal · 2023</text>
+<text x="3314" y="711" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="3372" y="250" width="370" height="492" rx="8" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<rect x="3372" y="250" width="370" height="34" rx="8" fill="#F2F2F5" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="3386" cy="267" r="4" fill="#5CB85C"/>
+<text x="3397" y="271" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2B2B33" text-anchor="start">Vista previa · #eventos</text>
+<rect x="3552" y="257" width="94" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3599" y="270" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">Seccion | Completa</text>
+<rect x="3654" y="257" width="78" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3693" y="270" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">PC | Tab | Mov</text>
+<rect x="3382" y="294" width="350" height="438" rx="6" fill="#FDF4F8" stroke="#E9D2DD" stroke-width="1"/>
+<text x="3396" y="322" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#7E6B94" text-anchor="start">Eventos</text>
+<line x1="3396" y1="330" x2="3718" y2="330" stroke="#EAD4E0" stroke-width="1.5"/>
+<rect x="3394" y="344" width="156" height="176" rx="8" fill="#FFFFFF" stroke="#EAD4E0" stroke-width="1"/>
+<rect x="3400" y="350" width="144" height="78" rx="6" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3404" y1="354" x2="3540" y2="424" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3540" y1="354" x2="3404" y2="424" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3430.0" y="379.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3472.0" y="393.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto 1</text>
+<text x="3404" y="444" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#C97A94" text-anchor="start">TORNEO</text>
+<text x="3404" y="460" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#7E6B94" text-anchor="start">Torneo Internacional VEX</text>
+<rect x="3404" y="472" width="134" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3404" y="485" width="118" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3404" y="498" width="96" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3560" y="344" width="156" height="176" rx="8" fill="#FFFFFF" stroke="#EAD4E0" stroke-width="1"/>
+<rect x="3566" y="350" width="144" height="78" rx="6" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3570" y1="354" x2="3706" y2="424" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3706" y1="354" x2="3570" y2="424" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3596.0" y="379.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3638.0" y="393.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto 2</text>
+<text x="3570" y="444" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#C97A94" text-anchor="start">CAMPEONATO</text>
+<text x="3570" y="460" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#7E6B94" text-anchor="start">Nacional Robotica 2024</text>
+<rect x="3570" y="472" width="134" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3570" y="485" width="118" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3570" y="498" width="96" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3394" y="534" width="156" height="176" rx="8" fill="#FFFFFF" stroke="#EAD4E0" stroke-width="1"/>
+<rect x="3400" y="540" width="144" height="78" rx="6" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3404" y1="544" x2="3540" y2="614" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3540" y1="544" x2="3404" y2="614" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3430.0" y="569.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3472.0" y="583.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto 3</text>
+<text x="3404" y="634" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#C97A94" text-anchor="start">PROYECTO</text>
+<text x="3404" y="650" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#7E6B94" text-anchor="start">Integrador AVISTOCK</text>
+<rect x="3404" y="662" width="134" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3404" y="675" width="118" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3404" y="688" width="96" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3560" y="534" width="156" height="176" rx="8" fill="#FFFFFF" stroke="#EAD4E0" stroke-width="1"/>
+<rect x="3566" y="540" width="144" height="78" rx="6" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3570" y1="544" x2="3706" y2="614" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3706" y1="544" x2="3570" y2="614" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3596.0" y="569.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3638.0" y="583.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto 4</text>
+<text x="3570" y="634" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#C97A94" text-anchor="start">CONCURSO</text>
+<text x="3570" y="650" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#7E6B94" text-anchor="start">Encuentro Femenil VEX</text>
+<rect x="3570" y="662" width="134" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3570" y="675" width="118" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+<rect x="3570" y="688" width="96" height="7" rx="3" fill="#ECE7EE" stroke="none" stroke-width="0"/>
+</g>
+
+  <!-- Row 2: Blog Posts -> Comentarios & Plantillas -> Medios & Herramientas -->
+  <g id="05_Blog_Publicaciones_Preview">
+<text x="780" y="828" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">05 · Editor Blog: Publicaciones, Auditoria y Carrusel Projekt</text>
+<rect x="780" y="840" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="780" y="840" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="794" y="854" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="807" y="871" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="828" y="866" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="828" y="879" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="792" y1="892" x2="963" y2="892" stroke="#CFCFD6" stroke-width="1"/>
+<text x="796" y="908" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="798" y="923" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="932" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Resumen / Stats</text>
+<text x="796" y="953" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="798" y="968" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="977" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Portada y Hero</text>
+<rect x="798" y="995" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1004" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="798" y="1022" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1031" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="798" y="1049" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1058" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Eventos</text>
+<rect x="798" y="1076" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1085" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="796" y="1106" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="790" y="1114" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="798" y="1121" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="815" y="1130" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Publicaciones</text>
+<rect x="798" y="1148" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1157" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Comentarios</text>
+<text x="796" y="1178" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="798" y="1193" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1202" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="798" y="1220" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="815" y="1229" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Medios y SEO</text>
+<line x1="792" y1="1366" x2="963" y2="1366" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="808" cy="1390" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="827" y="1388" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="827" y="1400" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="975" y="840" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="995" y="866" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Blog · Publicaciones</text>
+<text x="995" y="882" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="1435" y="854" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1478.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="1528" y="854" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1567.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="1614" y="854" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="1658.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="992" y="910" width="326" height="326" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1008" y="934" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Nueva / Editar publicacion</text>
+<text x="1008" y="955" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Titulo del post</text>
+<rect x="1008" y="960" width="292" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="1017" y="977.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Campeonato Nacional de Robotica</text>
+<text x="1008" y="1005" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Categoria</text>
+<rect x="1008" y="1010" width="140" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="1017" y="1027.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Robotica</text>
+<text x="1160" y="1005" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Estado</text>
+<rect x="1160" y="1010" width="140" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="1169" y="1027.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">PUBLICADO / BORRADOR</text>
+<text x="1008" y="1055" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Contenido</text>
+<rect x="1008" y="1060" width="292" height="58" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="1017" y="1093.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">Resumen de mi participacion...</text>
+<text x="1008" y="1139" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6E6E7A" text-anchor="start">Imagen portada</text>
+<rect x="1008" y="1144" width="210" height="26" rx="5" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1"/>
+<text x="1017" y="1161.0" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#8A8A96" text-anchor="start">campeonato.jpeg</text>
+<rect x="1226" y="1144" width="74" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1263.0" y="1161.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Subir</text>
+<rect x="1008" y="1180" width="13" height="13" rx="3" fill="#C97A94" stroke="#C97A94" stroke-width="1"/>
+<text x="1027" y="1191" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="start">Destacar en carrusel &quot;Projekt&quot;</text>
+<rect x="1008" y="1202" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="1067.0" y="1219.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Auditar borrador</text>
+<rect x="1152" y="1202" width="148" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="1226.0" y="1219.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Publicar en Blog</text>
+<rect x="992" y="1248" width="326" height="154" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1008" y="1268" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B2B33" text-anchor="start">Publicaciones (4)   [Buscar...] [Estado]</text>
+<rect x="1006" y="1280" width="298" height="32" rx="5" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<text x="1016" y="1294" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Campeonato Nacional ★</text>
+<text x="1016" y="1306" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Robotica · PUBLICADO</text>
+<text x="1274" y="1300" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="1006" y="1318" width="298" height="32" rx="5" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<text x="1016" y="1332" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Proyecto Avistock ★</text>
+<text x="1016" y="1344" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Proyectos · PUBLICADO</text>
+<text x="1274" y="1338" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="1006" y="1356" width="298" height="32" rx="5" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="0.9"/>
+<text x="1016" y="1370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Vida Universitaria</text>
+<text x="1016" y="1382" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Universidad · PUBLICADO</text>
+<text x="1274" y="1376" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">[E] [X]</text>
+<rect x="1332" y="910" width="370" height="492" rx="8" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<rect x="1332" y="910" width="370" height="34" rx="8" fill="#F2F2F5" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="1346" cy="927" r="4" fill="#5CB85C"/>
+<text x="1357" y="931" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2B2B33" text-anchor="start">Vista previa · blog.html</text>
+<rect x="1512" y="917" width="94" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1559" y="930" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">Seccion | Completa</text>
+<rect x="1614" y="917" width="78" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1653" y="930" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">PC | Tab | Mov</text>
+<rect x="1342" y="954" width="350" height="438" rx="6" fill="#FDF4F8" stroke="#E9D2DD" stroke-width="1"/>
+<rect x="1354" y="966" width="326" height="178" rx="12" fill="#FFFFFF" stroke="#F2C8D5" stroke-width="1.4"/>
+<text x="1366" y="986" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#C97A94" text-anchor="start">Carrusel &quot;Projekt&quot; (Destacados)</text>
+<line x1="1366" y1="994" x2="1668" y2="994" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1368" y="1004" width="298" height="110" rx="8" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="1372" y1="1008" x2="1662" y2="1110" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="1662" y1="1008" x2="1372" y2="1110" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="1475.0" y="1049.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1517.0" y="1063.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">&lt;  Foto Destacada  &gt;</text>
+<text x="1517.0" y="1132" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Campeonato Nacional</text>
+<rect x="1354" y="1158" width="326" height="224" rx="12" fill="#FFFFFF" stroke="#F2C8D5" stroke-width="1.4"/>
+<text x="1366" y="1178" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#C97A94" text-anchor="start">Publicaciones y Trabajos (4)</text>
+<line x1="1366" y1="1186" x2="1668" y2="1186" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1366" y="1196" width="144" height="82" rx="8" fill="#FDF4F7" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1374" y="1202" width="128" height="38" rx="5" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="1378" y1="1206" x2="1498" y2="1236" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="1498" y1="1206" x2="1378" y2="1236" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="1396.0" y="1211.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1438.0" y="1225.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto</text>
+<text x="1438" y="1253" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">Campeonato</text>
+<rect x="1380" y="1260" width="116" height="6" rx="3" fill="#EADBE2" stroke="none" stroke-width="0"/>
+<rect x="1520" y="1196" width="144" height="82" rx="8" fill="#FDF4F7" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1528" y="1202" width="128" height="38" rx="5" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="1532" y1="1206" x2="1652" y2="1236" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="1652" y1="1206" x2="1532" y2="1236" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="1550.0" y="1211.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1592.0" y="1225.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto</text>
+<text x="1592" y="1253" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">Avistock</text>
+<rect x="1534" y="1260" width="116" height="6" rx="3" fill="#EADBE2" stroke="none" stroke-width="0"/>
+<rect x="1366" y="1286" width="144" height="82" rx="8" fill="#FDF4F7" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1374" y="1292" width="128" height="38" rx="5" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="1378" y1="1296" x2="1498" y2="1326" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="1498" y1="1296" x2="1378" y2="1326" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="1396.0" y="1301.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1438.0" y="1315.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto</text>
+<text x="1438" y="1343" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">Vida Univ.</text>
+<rect x="1380" y="1350" width="116" height="6" rx="3" fill="#EADBE2" stroke="none" stroke-width="0"/>
+<rect x="1520" y="1286" width="144" height="82" rx="8" fill="#FDF4F7" stroke="#F2C8D5" stroke-width="1"/>
+<rect x="1528" y="1292" width="128" height="38" rx="5" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="1532" y1="1296" x2="1652" y2="1326" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="1652" y1="1296" x2="1532" y2="1326" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="1550.0" y="1301.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="1592.0" y="1315.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">Foto</text>
+<text x="1592" y="1343" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">Morelia</text>
+<rect x="1534" y="1350" width="116" height="6" rx="3" fill="#EADBE2" stroke="none" stroke-width="0"/>
+</g>
+  <line x1="1730" y1="1120" x2="1790" y2="1120" stroke="#9E9EA8" stroke-width="2" stroke-dasharray="6 4"/>
+  <g id="06_Comentarios_y_Plantillas">
+<text x="1800" y="828" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">06 · Moderacion de Comentarios + Plantillas y Flujo CMS Core</text>
+<rect x="1800" y="840" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="1800" y="840" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="1814" y="854" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="1827" y="871" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="1848" y="866" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="1848" y="879" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="1812" y1="892" x2="1983" y2="892" stroke="#CFCFD6" stroke-width="1"/>
+<text x="1816" y="908" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="1818" y="923" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="932" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Resumen / Stats</text>
+<text x="1816" y="953" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="1818" y="968" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="977" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Portada y Hero</text>
+<rect x="1818" y="995" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1004" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="1818" y="1022" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1031" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="1818" y="1049" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1058" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Eventos</text>
+<rect x="1818" y="1076" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1085" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="1816" y="1106" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="1818" y="1121" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1130" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Publicaciones</text>
+<rect x="1810" y="1141" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="1818" y="1148" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="1835" y="1157" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Comentarios</text>
+<text x="1816" y="1178" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="1818" y="1193" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1202" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="1818" y="1220" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="1835" y="1229" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Medios y SEO</text>
+<line x1="1812" y1="1366" x2="1983" y2="1366" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="1828" cy="1390" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="1847" y="1388" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="1847" y="1400" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="1995" y="840" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2015" y="866" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Blog · Comentarios &amp; Flujo CMS</text>
+<text x="2015" y="882" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="2455" y="854" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="2498.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="2548" y="854" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="2587.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="2634" y="854" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="2678.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="2012" y="910" width="355" height="250" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2028" y="934" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Bandeja de comentarios (3)</text>
+<rect x="2026" y="950" width="327" height="54" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2036" y="968" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B2B33" text-anchor="start">Profesor</text>
+<rect x="2122" y="955" width="56" height="20" rx="10" fill="#E8F5E9" stroke="none" stroke-width="0"/>
+<text x="2150.0" y="968.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="middle">Visible</text>
+<text x="2036" y="988" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Excelente estructura en tu panel...</text>
+<text x="2284" y="976" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#6E6E7A" text-anchor="start">[Ocultar] [X]</text>
+<rect x="2026" y="1014" width="327" height="54" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2036" y="1032" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B2B33" text-anchor="start">Companero</text>
+<rect x="2122" y="1019" width="56" height="20" rx="10" fill="#E8F5E9" stroke="none" stroke-width="0"/>
+<text x="2150.0" y="1032.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="middle">Visible</text>
+<text x="2036" y="1052" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Me encanta el diseno coquette...</text>
+<text x="2284" y="1040" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#6E6E7A" text-anchor="start">[Ocultar] [X]</text>
+<rect x="2026" y="1078" width="327" height="54" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2036" y="1096" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2B2B33" text-anchor="start">Invitado</text>
+<rect x="2122" y="1083" width="56" height="20" rx="10" fill="#E8F5E9" stroke="none" stroke-width="0"/>
+<text x="2150.0" y="1096.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="middle">Visible</text>
+<text x="2036" y="1116" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Mucho exito en tus torneos.</text>
+<text x="2284" y="1104" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#6E6E7A" text-anchor="start">[Ocultar] [X]</text>
+<rect x="2381" y="910" width="341" height="250" rx="8" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<rect x="2381" y="910" width="341" height="34" rx="8" fill="#F2F2F5" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="2395" cy="927" r="4" fill="#5CB85C"/>
+<text x="2406" y="931" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2B2B33" text-anchor="start">Vista previa · Blog</text>
+<rect x="2532" y="917" width="94" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="2579" y="930" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">Seccion | Completa</text>
+<rect x="2634" y="917" width="78" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="2673" y="930" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#6E6E7A" text-anchor="middle">PC | Tab | Mov</text>
+<rect x="2391" y="954" width="321" height="196" rx="6" fill="#FDF4F8" stroke="#E9D2DD" stroke-width="1"/>
+<rect x="2403" y="966" width="297" height="174" rx="10" fill="#FFFFFF" stroke="#F2C8D5" stroke-width="1.2"/>
+<text x="2415" y="985" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#C97A94" text-anchor="start">Comentarios (Reacciones)</text>
+<rect x="2415" y="998" width="273" height="34" rx="6" fill="#FCF4F6" stroke="#F2C8D5" stroke-width="0.9"/>
+<text x="2425" y="1018" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#2B2B33" text-anchor="start">Profesor: &quot;Excelente estructura en tu&quot;</text>
+<rect x="2415" y="1040" width="273" height="34" rx="6" fill="#FCF4F6" stroke="#F2C8D5" stroke-width="0.9"/>
+<text x="2425" y="1060" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#2B2B33" text-anchor="start">Companero: &quot;Me encanta el diseno coque&quot;</text>
+<rect x="2415" y="1082" width="273" height="34" rx="6" fill="#FCF4F6" stroke="#F2C8D5" stroke-width="0.9"/>
+<text x="2425" y="1102" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#2B2B33" text-anchor="start">Invitado: &quot;Mucho exito en tus torneos&quot;</text>
+<rect x="2012" y="1176" width="710" height="226" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2028" y="1200" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Plantillas CMS Core y Ciclo de Estados Editorial</text>
+<text x="2028" y="1216" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Separacion estricta LANDING_CV (allow_published_edit=true) vs DEV_BLOG (frozen_template)</text>
+<rect x="2034" y="1232" width="134" height="34" rx="6" fill="#F4F4F8" stroke="#9E9EA8" stroke-width="1.1"/>
+<text x="2101" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#2B2B33" text-anchor="middle">BORRADOR</text>
+<text x="2187" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E6E7A" text-anchor="middle">-&gt;</text>
+<rect x="2206" y="1232" width="134" height="34" rx="6" fill="#F4F4F8" stroke="#9E9EA8" stroke-width="1.1"/>
+<text x="2273" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#2B2B33" text-anchor="middle">EN_REVISION</text>
+<text x="2359" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E6E7A" text-anchor="middle">-&gt;</text>
+<rect x="2378" y="1232" width="134" height="34" rx="6" fill="#F6E7EE" stroke="#C97A94" stroke-width="1.1"/>
+<text x="2445" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#C97A94" text-anchor="middle">PUBLICADO</text>
+<text x="2531" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E6E7A" text-anchor="middle">-&gt;</text>
+<rect x="2550" y="1232" width="134" height="34" rx="6" fill="#F4F4F8" stroke="#9E9EA8" stroke-width="1.1"/>
+<text x="2617" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#2B2B33" text-anchor="middle">ARCHIVADO</text>
+<rect x="2034" y="1284" width="326" height="98" rx="7" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2046" y="1306" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#2B2B33" text-anchor="start">Plantilla Landing Profesional</text>
+<rect x="2242" y="1292" width="102" height="20" rx="10" fill="#F6E7EE" stroke="none" stroke-width="0"/>
+<text x="2293.0" y="1305.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#C97A94" text-anchor="middle">LANDING_CV</text>
+<text x="2046" y="1328" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Contrato: seo_title, seo_description, author</text>
+<text x="2046" y="1348" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2E7D32" text-anchor="start">Edicion post-publicacion: PERMITIDA</text>
+<text x="2046" y="1366" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">is_default: true (protegida)</text>
+<rect x="2374" y="1284" width="326" height="98" rx="7" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2386" y="1306" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#2B2B33" text-anchor="start">Plantilla Blog Personal</text>
+<rect x="2598" y="1292" width="86" height="20" rx="10" fill="#EFEBF5" stroke="none" stroke-width="0"/>
+<text x="2641.0" y="1305.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6D5A82" text-anchor="middle">DEV_BLOG</text>
+<text x="2386" y="1328" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Contrato: categoria, reading_time, featured</text>
+<text x="2386" y="1348" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="start">Congela frozen_template al publicar</text>
+<text x="2386" y="1366" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Auditoria editorial automatica integrada</text>
+</g>
+  <line x1="2750" y1="1120" x2="2810" y2="1120" stroke="#9E9EA8" stroke-width="2" stroke-dasharray="6 4"/>
+  <g id="07_Medios_SEO_Herramientas">
+<text x="2820" y="828" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#44444E" text-anchor="start">07 · Biblioteca de Medios, Vista Previa SEO y Herramientas</text>
+<rect x="2820" y="840" width="940" height="580" rx="8" fill="#FAFAFA" stroke="#9E9EA8" stroke-width="1.5"/>
+<rect x="2820" y="840" width="195" height="580" rx="8" fill="#F4F4F6" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="2834" y="854" width="26" height="26" rx="6" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="2847" y="871" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="2868" y="866" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Harumi.Dev CMS</text>
+<text x="2868" y="879" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Maquetado Panel</text>
+<line x1="2832" y1="892" x2="3003" y2="892" stroke="#CFCFD6" stroke-width="1"/>
+<text x="2836" y="908" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">GENERAL</text>
+<rect x="2838" y="923" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="932" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Resumen / Stats</text>
+<text x="2836" y="953" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">LANDING PROFESIONAL</text>
+<rect x="2838" y="968" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="977" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Portada y Hero</text>
+<rect x="2838" y="995" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1004" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Lenguajes</text>
+<rect x="2838" y="1022" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1031" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Proyectos</text>
+<rect x="2838" y="1049" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1058" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Eventos</text>
+<rect x="2838" y="1076" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1085" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Certificaciones</text>
+<text x="2836" y="1106" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">BLOG PERSONAL</text>
+<rect x="2838" y="1121" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1130" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Publicaciones</text>
+<rect x="2838" y="1148" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1157" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Comentarios</text>
+<text x="2836" y="1178" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8C8C98" text-anchor="start">SISTEMA</text>
+<rect x="2838" y="1193" width="10" height="10" rx="2" fill="#C8C8D2" stroke="none" stroke-width="0"/>
+<text x="2855" y="1202" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#2B2B33" text-anchor="start">Plantillas CMS</text>
+<rect x="2830" y="1213" width="175" height="24" rx="5" fill="#F6E7EE" stroke="#C97A94" stroke-width="0.8"/>
+<rect x="2838" y="1220" width="10" height="10" rx="2" fill="#C97A94" stroke="none" stroke-width="0"/>
+<text x="2855" y="1229" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C97A94" text-anchor="start">Medios y SEO</text>
+<line x1="2832" y1="1366" x2="3003" y2="1366" stroke="#CFCFD6" stroke-width="1"/>
+<circle cx="2848" cy="1390" r="12" fill="#EAEAEF" stroke="#9E9EA8"/>
+<text x="2867" y="1388" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#2B2B33" text-anchor="start">Harumi Rincon</text>
+<text x="2867" y="1400" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#6E6E7A" text-anchor="start">ADMIN · Salir</text>
+<rect x="3015" y="840" width="745" height="54" rx="0" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3035" y="866" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2B2B33" text-anchor="start">Medios y Herramientas</text>
+<text x="3035" y="882" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#6E6E7A" text-anchor="start">Vista dedicada de edicion — wireframe funcional</text>
+<rect x="3475" y="854" width="86" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3518.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Landing</text>
+<rect x="3568" y="854" width="78" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3607.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Ver Blog</text>
+<rect x="3654" y="854" width="88" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="3698.0" y="871.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">API Docs</text>
+<rect x="3032" y="910" width="430" height="326" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3048" y="934" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#2B2B33" text-anchor="start">Biblioteca de Medios (7 fotos + subida real)</text>
+<rect x="3048" y="948" width="398" height="38" rx="6" fill="#F5F5F8" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3060" y="971" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">[ Seleccionar archivo ]   [ alt_text obligatorio ]</text>
+<rect x="3366" y="954" width="72" height="26" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="3402.0" y="971.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Subir</text>
+<rect x="3048" y="998" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3054" y="1004" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3058" y1="1008" x2="3164" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3164" y1="1008" x2="3058" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3069.0" y="1025.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3111.0" y="1039.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">perfil.jpeg</text>
+<text x="3058" y="1081" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">perfil.jpeg</text>
+<text x="3058" y="1094" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3184" y="998" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3190" y="1004" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3194" y1="1008" x2="3300" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3300" y1="1008" x2="3194" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3205.0" y="1025.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3247.0" y="1039.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">campeonato.jpg</text>
+<text x="3194" y="1081" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">campeonato.jpg</text>
+<text x="3194" y="1094" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3320" y="998" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3326" y="1004" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3330" y1="1008" x2="3436" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3436" y1="1008" x2="3330" y2="1062" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3341.0" y="1025.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3383.0" y="1039.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">morelia.jpg</text>
+<text x="3330" y="1081" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">morelia.jpg</text>
+<text x="3330" y="1094" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3048" y="1112" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3054" y="1118" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3058" y1="1122" x2="3164" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3164" y1="1122" x2="3058" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3069.0" y="1139.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3111.0" y="1153.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">avistock.jpg</text>
+<text x="3058" y="1195" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">avistock.jpg</text>
+<text x="3058" y="1208" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3184" y="1112" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3190" y="1118" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3194" y1="1122" x2="3300" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3300" y1="1122" x2="3194" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3205.0" y="1139.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3247.0" y="1153.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">intercecyte.jpg</text>
+<text x="3194" y="1195" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">intercecyte.jpg</text>
+<text x="3194" y="1208" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3320" y="1112" width="126" height="104" rx="6" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<rect x="3326" y="1118" width="114" height="62" rx="4" fill="#EAEAEF" stroke="#9E9EA8" stroke-width="1"/>
+<line x1="3330" y1="1122" x2="3436" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<line x1="3436" y1="1122" x2="3330" y2="1176" stroke="#C4C4CE" stroke-width="1"/>
+<rect x="3341.0" y="1139.0" width="84" height="20" rx="4" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="0.8"/>
+<text x="3383.0" y="1153.0" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#6E6E7A" text-anchor="middle">femenil.jpg</text>
+<text x="3330" y="1195" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#2B2B33" text-anchor="start">femenil.jpg</text>
+<text x="3330" y="1208" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#C97A94" text-anchor="start">[Copiar URL]</text>
+<rect x="3476" y="910" width="266" height="148" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3490" y="934" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Vista previa SEO (Google)</text>
+<rect x="3490" y="946" width="238" height="96" rx="6" fill="#FAFAFC" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3500" y="964" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#555555" text-anchor="start">harumi-cms-api.vercel.app/site/landing/</text>
+<text x="3500" y="982" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#1A0DAB" text-anchor="start">Harumi | Ing. en TI e Innovacion</text>
+<rect x="3500" y="994" width="210" height="7" rx="3" fill="#E2E2E8" stroke="none" stroke-width="0"/>
+<rect x="3500" y="1008" width="190" height="7" rx="3" fill="#E2E2E8" stroke="none" stroke-width="0"/>
+<rect x="3500" y="1022" width="140" height="7" rx="3" fill="#E2E2E8" stroke="none" stroke-width="0"/>
+<rect x="3476" y="1072" width="266" height="164" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3490" y="1096" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Herramientas utiles</text>
+<rect x="3490" y="1110" width="238" height="28" rx="6" fill="#C97A94" stroke="#C97A94" stroke-width="1.2"/>
+<text x="3609.0" y="1128.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">Exportar respaldo completo (.json)</text>
+<rect x="3490" y="1146" width="238" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3609.0" y="1163.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Abrir Swagger UI (/docs)</text>
+<rect x="3490" y="1180" width="238" height="26" rx="6" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+<text x="3609.0" y="1197.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#2B2B33" text-anchor="middle">Abrir ReDoc (/redoc)</text>
+<rect x="3032" y="1250" width="710" height="152" rx="8" fill="#FFFFFF" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3048" y="1274" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2B2B33" text-anchor="start">Bitacora de auditoria de cambios</text>
+<line x1="3048" y1="1284" x2="3726" y2="1284" stroke="#CFCFD6" stroke-width="1"/>
+<text x="3052" y="1306" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">03/12 19:20</text>
+<rect x="3142" y="1294" width="162" height="20" rx="10" fill="#EFEFF4" stroke="none" stroke-width="0"/>
+<text x="3223.0" y="1307.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">LANDING_PROFILE_UPDATED</text>
+<text x="3322" y="1306" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="start">LandingProfile</text>
+<text x="3442" y="1306" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Actualizacion portada y SEO</text>
+<text x="3052" y="1334" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">03/12 19:15</text>
+<rect x="3142" y="1322" width="162" height="20" rx="10" fill="#EFEFF4" stroke="none" stroke-width="0"/>
+<text x="3223.0" y="1335.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">BLOG_POST_CREATED</text>
+<text x="3322" y="1334" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="start">BlogPost</text>
+<text x="3442" y="1334" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Publicacion en carrusel Projekt</text>
+<text x="3052" y="1362" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">03/12 19:10</text>
+<rect x="3142" y="1350" width="162" height="20" rx="10" fill="#EFEFF4" stroke="none" stroke-width="0"/>
+<text x="3223.0" y="1363.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="middle">MEDIA_UPLOADED</text>
+<text x="3322" y="1362" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2B2B33" text-anchor="start">MediaAsset</text>
+<text x="3442" y="1362" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Imagen validada por MIME + alt_text</text>
+</g>
+
+  <!-- Notes Card under Login -->
+  <g id="Notas_Diseno">
+    <rect x="60" y="720" width="640" height="690" rx="10" fill="#FFFFFF" stroke="#9E9EA8" stroke-width="1.2"/>
+    <text x="88" y="760" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#2B2B33" text-anchor="start">Notas de Planificacion UI / UX</text>
+    <line x1="88" y1="774" x2="672" y2="774" stroke="#CFCFD6" stroke-width="1"/>
+    <text x="88" y="806" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">1. Principio de orden y baja saturacion:</text>
+    <text x="88" y="828" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6E6E7A" text-anchor="start">   Cada modulo editable tiene su propia pantalla dedicada en el menu</text>
+    <text x="88" y="848" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6E6E7A" text-anchor="start">   lateral para evitar formularios largos o sobrecargados.</text>
+    <text x="88" y="886" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">2. Vista previa real con CSS propio:</text>
+    <text x="88" y="908" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6E6E7A" text-anchor="start">   Cada editor divide la pantalla en formulario (izq) y vista previa</text>
+    <text x="88" y="928" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6E6E7A" text-anchor="start">   (der) cargando styles.css de Harumi (Landing y Blog coquette).</text>
+    <text x="88" y="966" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">3. Paleta base del sistema:</text>
+    <rect x="88" y="982" width="92" height="34" rx="6" fill="#FAF7FA" stroke="#9E9EA8" stroke-width="1"/>
+    <text x="134" y="1003" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="middle">#FAF7FA</text>
+    <rect x="192" y="982" width="92" height="34" rx="6" fill="#9E4464" stroke="none" stroke-width="0"/>
+    <text x="238" y="1003" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">#9E4464</text>
+    <rect x="296" y="982" width="92" height="34" rx="6" fill="#FFB6C1" stroke="#CFCFD6" stroke-width="1"/>
+    <text x="342" y="1003" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#2B2B33" text-anchor="middle">#FFB6C1</text>
+    <rect x="400" y="982" width="92" height="34" rx="6" fill="#9D8BB0" stroke="none" stroke-width="0"/>
+    <text x="446" y="1003" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">#9D8BB0</text>
+    <rect x="504" y="982" width="92" height="34" rx="6" fill="#221B2B" stroke="none" stroke-width="0"/>
+    <text x="550" y="1003" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">#221B2B</text>
+    <text x="88" y="1054" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">4. Conexion con las 2 APIs del proyecto:</text>
+    <text x="88" y="1076" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   · CMS Core + Sitios: /api/v1/landing, /api/v1/blog, /api/v1/templates</text>
+    <text x="88" y="1098" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   · Metrics API: /api/v1/metrics/summary y /api/v1/metrics/events</text>
+    <text x="88" y="1136" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">5. Controles de UI incluidos (Unidad II):</text>
+    <text x="88" y="1158" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   Barra lateral, barra superior, campos de texto, selectores, checkboxes,</text>
+    <text x="88" y="1178" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   botones primarios/secundarios, listas, tablas, tarjetas y vistas previas.</text>
+    <text x="88" y="1218" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#C97A94" text-anchor="start">6. Responsividad planificada:</text>
+    <text x="88" y="1240" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   · Escritorio (1440px): Sidebar fija + panel dividido 46% / 54%</text>
+    <text x="88" y="1262" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6E6E7A" text-anchor="start">   · Tablet / Movil (390px): Menu colapsable + vista apilada</text>
+    <rect x="88" y="1300" width="584" height="78" rx="8" fill="#FAF7FA" stroke="#CFCFD6" stroke-width="1"/>
+    <text x="106" y="1328" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#2B2B33" text-anchor="start">Repositorios y despliegue del sistema:</text>
+    <text x="106" y="1348" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E7A" text-anchor="start">Frontend: harumi-cms-frontend.vercel.app</text>
+    <text x="106" y="1366" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E7A" text-anchor="start">API Docs: harumi-cms-api.vercel.app/docs</text>
+  </g>
+</svg>
